@@ -1,4 +1,4 @@
-# زحمة (Zahma)
+# Zahma
 
 A hackathon prototype built for [Cosmo Hacks](https://cosmohacks.devpost.com/).
 
@@ -7,7 +7,7 @@ create before publishing, and gets an alternative slot calculated across the who
 cohort.
 
 Students and the instructors or TAs who set their deadlines are the people this is
-meant for. The name زحمة ("crowding", in Egyptian Arabic) is a working title.
+meant for. The name Zahma ("crowding", in Egyptian Arabic) is a working title.
 
 ## Status: early prototype
 
